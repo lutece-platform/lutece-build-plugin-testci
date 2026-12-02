@@ -31,3 +31,4 @@ Désactivation du HTTP_BLOCKER
 Désactivation du profile maven 'integration-test' inutilisé
 Test pour passage de Maven 3.8.5 vers 3.9.12
 Test 
+Test reposilite
